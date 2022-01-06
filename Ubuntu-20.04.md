@@ -26,7 +26,7 @@ sudo apt install nvidia-driver-470-server
 1. system password
 1. master public ssh key
 1. cloud-init script
-1. supported OS
+1. supported OS ("Ubuntu Focal")
 1. net config (bonded-aggregated)
 
 ## not honored/unsupported config from "Edit Server" page
