@@ -4,7 +4,7 @@
 # install nvidia cuda
 
 ```sh
-sudo apt install nvidia-headless-470
+sudo apt install nvidia-cuda-toolkit
 ```
 
 1. https://linuxconfig.org/how-to-install-cuda-on-ubuntu-20-04-focal-fossa-linux
