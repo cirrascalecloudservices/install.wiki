@@ -1,11 +1,11 @@
-# overview
+# Overview
 
 1. installs to smallest disk
 1. cloud-init user-data must be #cloud-config yaml
    1. (cirrascale ubuntu 20.04 cloud-init user-data does not support arbitrary shell scripts)
 1. pre-configures nvidia apt repo
 
-# install nvidia
+# Install NVIDIA
 
 ```sh
 sudo apt install nvidia-cuda-toolkit
