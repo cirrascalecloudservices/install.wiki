@@ -2,7 +2,7 @@ This page documents Cirrascale's Ubuntu 20.04 image support.
 
 # Overview
 
-1. uses ubuntu autoinstall
+1. uses ubuntu autoinstall https://ubuntu.com/server/docs/install/autoinstall
 1. installs to smallest disk
 1. cirrascale user password-less sudo
 1. cloud-init user-data must be #cloud-config yaml
