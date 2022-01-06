@@ -4,6 +4,6 @@
 # install nvidia cuda
 
 ```sh
-sudo apt install nvidia-headless-470-server
+sudo apt install nvidia-headless-470
 ```
 https://askubuntu.com/questions/830983/how-to-winstall-nvidia-drivers-to-use-cuda-without-also-installing-x11/922445#922445
