@@ -4,7 +4,7 @@ This page documents Cirrascale's Ubuntu 20.04 image support.
 
 1. uses ubuntu autoinstall https://ubuntu.com/server/docs/install/autoinstall
 1. installs to smallest disk
-1. cirrascale user password-less sudo
+1. default user "cirrascale" password-less sudo
 1. cloud-init user-data must be #cloud-config yaml
    1. https://cloudinit.readthedocs.io/en/latest/topics/examples.html
    1. (cirrascale ubuntu 20.04 cloud-init user-data does not support arbitrary #!x-shellscript shell scripts)
