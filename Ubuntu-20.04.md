@@ -18,16 +18,21 @@ sudo apt install nvidia-driver-470-server
 
 # Appendix
 
+## honored/supported config from "Edit Server" page
+
 1. name/node_name
 1. networks
 1. nameservers
-1. gpus/nvidia driver/nvidia cuda/nvidia cudnn
 1. system password
 1. master public ssh key
 1. cloud-init script
 1. supported OS
-1. nas share/nas address
 1. net config (bonded-aggregated)
+
+## not honored/unsupported config from "Edit Server" page
+
+1. gpus/nvidia driver/nvidia cuda/nvidia cudnn
+1. nas share/nas address
 1. extra drive/extra drive part/extra drive mount
 1. show monitoring
 1. swap off
