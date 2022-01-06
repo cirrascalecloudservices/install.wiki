@@ -5,7 +5,7 @@ This page documents Cirrascale's Ubuntu 20.04 image support.
 1. installs to smallest disk
 1. cirrascale user password-less sudo
 1. cloud-init user-data must be #cloud-config yaml
-   1. (cirrascale ubuntu 20.04 cloud-init user-data does not support arbitrary x-shellscript shell scripts)
+   1. (cirrascale ubuntu 20.04 cloud-init user-data does not support arbitrary #!x-shellscript shell scripts)
 1. pre-configures nvidia apt repo (TODO MAY NOT NEED TODO THIS)
 
 # Install NVIDIA
