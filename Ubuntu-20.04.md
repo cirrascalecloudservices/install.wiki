@@ -15,3 +15,19 @@ sudo apt install nvidia-driver-470-server
 1. https://linuxconfig.org/how-to-install-cuda-on-ubuntu-20-04-focal-fossa-linux
 1. https://linuxconfig.org/how-to-install-the-nvidia-drivers-on-ubuntu-20-04-focal-fossa-linux
 1. https://askubuntu.com/questions/830983/how-to-winstall-nvidia-drivers-to-use-cuda-without-also-installing-x11/922445#922445
+
+# Appendix
+
+1. name/node_name
+1. networks
+1. nameservers
+1. gpus/nvidia driver/nvidia cuda/nvidia cudnn
+1. system password
+1. master public ssh key
+1. cloud-init script
+1. supported OS
+1. nas share/nas address
+1. net config (bonded-aggregated)
+1. extra drive/extra drive part/extra drive mount
+1. show monitoring
+1. swap off
