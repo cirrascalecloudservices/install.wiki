@@ -4,6 +4,7 @@
 # install nvidia cuda
 
 ```sh
+sudo apt install nvidia-driver-470
 sudo apt install nvidia-cuda-toolkit
 ```
 
