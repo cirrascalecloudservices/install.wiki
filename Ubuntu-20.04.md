@@ -23,7 +23,7 @@ sudo apt install nvidia-driver-470-server # metapackage
 
 # Appendix
 
-## honored/supported config from "Edit Server" page
+## honored/supported config from Maps "Edit Server" page
 
 1. name/node_name
 1. networks
@@ -34,7 +34,7 @@ sudo apt install nvidia-driver-470-server # metapackage
 1. supported OS ("Ubuntu Focal")
 1. net config (bonded-aggregated)
 
-## not honored/not supported config from "Edit Server" page
+## not honored/not supported config from Maps "Edit Server" page
 
 1. gpus/nvidia driver/nvidia cuda/nvidia cudnn
 1. nas share/nas address
