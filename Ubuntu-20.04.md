@@ -16,12 +16,10 @@ This page documents Cirrascale's Ubuntu 20.04 image support.
 sudo apt install cuda
 ```
 
-```sh
 <strike>
 sudo apt install nvidia-cuda-toolkit
 sudo apt install nvidia-driver-470-server # metapackage
 </strike>
-```
 
 1. https://linuxconfig.org/how-to-install-cuda-on-ubuntu-20-04-focal-fossa-linux
 1. https://linuxconfig.org/how-to-install-the-nvidia-drivers-on-ubuntu-20-04-focal-fossa-linux
