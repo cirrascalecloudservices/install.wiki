@@ -24,7 +24,7 @@ sudo apt install cuda
 # Install NVIDIA on lxd machine container
 
 ```sh
-sudo apt install cuda nvidia-cuda-toolkit
+sudo apt install nvidia-cuda-toolkit
 ```
 
 # Appendix
