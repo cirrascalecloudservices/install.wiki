@@ -13,7 +13,7 @@ This page documents Cirrascale's Ubuntu 20.04 image support.
 # Install NVIDIA
 
 ```sh
-sudo apt install cuda
+sudo apt install cuda nvidia-cuda-toolkit
 ```
 
 <strike>
