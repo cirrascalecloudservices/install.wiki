@@ -14,6 +14,7 @@ This page documents Cirrascale's Ubuntu 20.04 image support.
 
 ```sh
 sudo apt install cuda nvidia-cuda-toolkit
+sudo systemctl set-default multi-user.target
 ```
 
 <strike>
