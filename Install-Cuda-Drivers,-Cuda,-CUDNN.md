@@ -1,5 +1,5 @@
 # Install GPU and cuda 11.5+ driver
-## Install prereq apps
+## Install prereq packages
 sudo apt-get update
 
 sudo apt-get install build-essential dkms
