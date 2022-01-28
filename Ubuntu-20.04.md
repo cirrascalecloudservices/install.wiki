@@ -12,7 +12,8 @@ This page documents Cirrascale's Ubuntu 20.04 image support.
 
 # Install NVIDIA on host
 
-1. @see https://developer.nvidia.com/cuda-toolkit-archive
+1. https://developer.nvidia.com/cuda-toolkit-archive
+   1. do the "Deb (Local)" install! it does a pinned, unattended install
 
 ```sh
 sudo apt install cuda-drivers
