@@ -6,7 +6,7 @@ sudo apt-get install build-essential dkms
 
 ## Download and install package
 
-1. 11.5.1 is the CUDA version
+1. 11.5.1 refers to the CUDA version
 1. 495 refers to the NVIDIA device driver version
 
 wget https://developer.download.nvidia.com/compute/cuda/11.5.1/local_installers/cuda_11.5.1_495.29.05_linux.run
