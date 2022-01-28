@@ -1,17 +1,17 @@
-# install GPU and cuda 11.5+ driver
-## install prereq apps
+# Install GPU and cuda 11.5+ driver
+## Install prereq apps
 sudo apt-get update
 
 sudo apt-get install build-essential dkms
 
-## download and install package
+## Download and install package
 wget https://developer.download.nvidia.com/compute/cuda/11.5.1/local_installers/cuda_11.5.1_495.29.05_linux.run
 
 sudo chmod +x cuda_11.5.1_495.29.05_linux.run
 
 sudo ./cuda_11.5.1_495.29.05_linux.run
 
-## add to PATH and LD_LIBRARY
+## Add to PATH and LD_LIBRARY
 
 export PATH=/usr/local/cuda-11.5/bin${PATH:+:${PATH}}
 
