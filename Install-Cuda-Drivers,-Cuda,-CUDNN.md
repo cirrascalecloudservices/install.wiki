@@ -20,3 +20,7 @@ sudo ./cuda_11.5.1_495.29.05_linux.run
 export PATH=/usr/local/cuda-11.5/bin${PATH:+:${PATH}}
 
 export LD_LIBRARY_PATH=/usr/local/cuda-11.5/lib64${LD_LIBRARY_PATH:+:${LD_LIBRARY_PATH}}
+
+## enable nvidia gpu persistence
+tar -jxvf /usr/share/doc/NVIDIA_GLX-1.0/samples/nvidia-persistenced-init.tar.bz2
+sudo ./nvidia-persistenced-init/install.sh
