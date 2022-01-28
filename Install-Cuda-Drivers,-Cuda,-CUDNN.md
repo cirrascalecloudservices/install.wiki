@@ -1,4 +1,4 @@
-# Install GPU and cuda 11.5+ driver
+# Install GPU driver and cuda 11.5.1
 ## Install prereq packages
 sudo apt-get update
 
