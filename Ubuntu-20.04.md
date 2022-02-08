@@ -28,10 +28,12 @@ This page documents Cirrascale's Ubuntu 20.04 image support.
 1. cloud-init script (must be #cloud-config yaml)
 1. supported OS ("Ubuntu Focal")
 1. net config (bonded-aggregated)
+1. cuda/nvidia
+   1. interpreted as a "Deb (Local)" url to download and install
 
 ## not honored/not supported config from Maps "Edit Server" page
 
-1. gpus/nvidia driver/nvidia cuda/nvidia cudnn
+1. gpus/nvidia driver/nvidia cudnn
 1. nas share/nas address
 1. extra drive/extra drive part/extra drive mount
 1. show monitoring
