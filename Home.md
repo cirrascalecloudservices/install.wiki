@@ -4,6 +4,13 @@ Welcome to the install wiki!
 
 1. https://developer.nvidia.com/cuda-toolkit-archive
 
+# CUDA DRIVER releases
+
+<pre>
+apt list cuda-drivers-
+</pre>
+and then press tab
+
 # CUDNN releases
 
 <pre>
