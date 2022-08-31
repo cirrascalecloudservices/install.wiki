@@ -6,4 +6,8 @@ Welcome to the install wiki!
 
 # CUDNN releases
 
+<pre>
+apt list libcudnn8 -a | col2
+</pre>
+
 1. https://developer.download.nvidia.com/compute/redist/cudnn
