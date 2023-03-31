@@ -1,5 +1,9 @@
 Welcome to the install wiki!
 
+```
+sudo sh -c "$(curl -s https://raw.githubusercontent.com/cirrascalecloudservices/install/main/install-cuda.sh)"
+```
+
 # CUDA releases
 
 <pre>
